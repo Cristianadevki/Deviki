@@ -8,5 +8,5 @@ alert("Erro! Verifique os dados fornecidos");}
 alert("Acesso permitido");}
 });
 document.querySelector("#inicio").addEventListener("click", function(){
-window.location.href = "devikiteste.html";
+window.location.href = "index.html";
 });
